@@ -35,3 +35,5 @@ lake env lean -DwarningAsError=true Audit.lean
 [Audit.lean](Audit.lean) prints Mathlib's target, checks the action and equation interfaces, screens transitive module names and checks the axioms of the listed results. The separate stationarity interface is checked for provenance. The dynamical reduction uses the base project's reversible update. Neither reference proof is a dependency.
 
 See the [research plan and acceptance criteria](docs/PLAN.md) for the next calculation and the comparison protocol.
+
+[Support independent mathematical research](https://emergentphysicslab.com/sponsor)
