@@ -24,7 +24,7 @@ Here C must include every relevant cost. This comparison applies before any clai
 
 ## Reproduce
 
-Lean 4.36.0 and Mathlib are pinned. The only direct project dependency is [C19Core at 256162ba](https://github.com/gpartin/C19Core/tree/256162ba4119650411258c4776638458ad21a481). This project uses that revision's V3.7 action, two complex triples, unit kinetic weights, χ₀ = 19, six face directions of weight 2 and twelve edge directions of weight 1. No change to the update is made.
+Lean 4.37.0 and Mathlib are pinned. The only direct project dependency is [C19Core at 6e13055f](https://github.com/gpartin/C19Core/tree/6e13055f085dd4d867eaabdab9ec70e44fb68b7c). The original derivation was pinned to C19Core 256162ba4119650411258c4776638458ad21a481 and uses its V3.7 action, two complex triples, unit kinetic weights, χ₀ = 19, six face directions of weight 2 and twelve edge directions of weight 1. No change to the update is made.
 
 ```sh
 lake exe cache get
