@@ -7,4 +7,4 @@ name = "LeanRHDerivation"
 [[require]]
 name = "C19Core"
 git = "https://github.com/gpartin/C19Core.git"
-rev = "256162ba4119650411258c4776638458ad21a481"
+rev = "0604380407f4bf6806e378802ae226bcc0826383"
